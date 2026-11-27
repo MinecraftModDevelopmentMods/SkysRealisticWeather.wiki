@@ -1,0 +1,37 @@
+[Home](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Home) · [Version support](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Version-Support)
+
+## Minecraft 1.10.2
+
+[Version guide](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Minecraft-1.10.2)
+
+### Players
+
+- [Getting started](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Getting-Started)
+- [Configuration](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Configuration)
+- [Climate presets and biomes](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Climates-and-Biomes)
+- [Weather events](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Weather-Events)
+- [Farming](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Farming)
+- [Thermometers](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Thermometers)
+- [Distant weather](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Distant-Weather)
+
+### Packs and servers
+
+- [Pack workflow](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Pack-Author-Workflow)
+- [Mod integrations](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Modpack-Integrations)
+- [CraftTweaker](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-CraftTweaker)
+- [Generator compatibility](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Generator-Compatibility)
+- [Administration](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Administration)
+- [Saved world settings](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Saved-World-Settings)
+- [Real-world requests](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Real-World-Weather)
+
+### Java API
+
+- [Getting started](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-API-Getting-Started)
+- [Overview](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-API-Overview)
+- [Complete reference](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-API-Reference)
+- [Java cookbook](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-API-Cookbook)
+- [Generation queries](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-API-World-Generation)
+- [Registration and events](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-API-Registration-and-Events)
+- [Heating and zones](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Temperature-Zones)
+
+[Troubleshooting](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Troubleshooting)
