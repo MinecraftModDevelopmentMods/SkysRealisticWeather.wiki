@@ -9,6 +9,7 @@
 - [Java API and examples](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-API-Getting-Started)
 - [API reference](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-API-Reference)
 - [Generator compatibility](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Generator-Compatibility)
+- [Multiplayer and performance](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Performance-and-Multiplayer)
 - [Integration versions](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Integration-Versions)
 
 ## Minecraft 1.10.2

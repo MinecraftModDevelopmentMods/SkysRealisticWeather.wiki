@@ -7,7 +7,7 @@ Use a release built for your Minecraft version and loader. Match client and serv
 | 1.10.2 | Forge 12.18.3.2511 | Java 8 | 0.1.21.110021 | 8 | 8 | [master-1.10.2](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/tree/master-1.10.2) |
 | 1.11.2 | Forge 13.20.1.2588 | Java 8 | 0.1.21.111021, local candidate | 8 | 8 | Local port; public branch and download not published yet. [Port guide](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Minecraft-1.11.2) |
 
-The 1.11.2 port has its own version hub, API examples, [integration matrix](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Integration-Versions) and configuration notes. Its code is local pending manual acceptance and publication. Do not copy a Forge config or a CraftTweaker script into another port without checking that port’s guide.
+The 1.11.2 port has its own version hub, API examples, [integration matrix](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Integration-Versions) and configuration notes. Its code is local pending manual acceptance and publication. Automated two-client multiplayer and repeated whole-chunk checks are [documented separately](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Performance-and-Multiplayer). Do not copy a Forge config or a CraftTweaker script into another port without checking that port’s guide.
 
 ## What the version numbers mean
 

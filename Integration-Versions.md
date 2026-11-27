@@ -25,4 +25,6 @@ The 1.10.2 entries refer to the implemented MMD source branch. The **1.11.2 port
 | **The Lost Cities** | 1.10.2, 1.11.2 | Seasonal snow and ice generation in Lost Cities worlds. |
 | **Base Metals** | 1.10.2, 1.11.2 | Supplies mercury for the thermometer recipe. Other mods providing the appropriate mercury ingredient can also be used. |
 
+The pinned 1.11.2 Biomes O’ Plenty, OTG/Biome Bundle and Lost Cities builds have completed [repeated whole-chunk comparisons with and without weather](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Performance-and-Multiplayer). All seven biome/generator profiles also pass fresh seasonal population checks. BOP’s native decoration variation and the effects of dense winter cover are documented with the results.
+
 RTG, Thaumcraft and AgriCraft have no published 1.11.2 targets in this qualification set. Their 1.10.2 support remains documented in its own guide. The 1.11.2 JEI bridge has API and dedicated-server loading coverage; its client category still needs gameplay acceptance.
