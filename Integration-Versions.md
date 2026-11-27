@@ -1,6 +1,6 @@
 # Integration versions
 
-The 1.10.2 entries refer to the implemented MMD source branch. The **1.11.2 port is local and unpublished**; its [pinned builds and qualification](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Port-Status) document the checks performed so far. Client visual acceptance remains separate. Install third-party jars for the same Minecraft version.
+The 1.10.2 entries refer to the implemented MMD source branch. The **1.11.2 port is local and unpublished**; its [pinned builds and qualification](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Port-Status) document the checks performed so far. General manual gameplay and visual acceptance remain separate. Install third-party jars for the same Minecraft version.
 
 | Mod | Minecraft versions | Integration |
 | --- | --- | --- |
@@ -27,4 +27,4 @@ The 1.10.2 entries refer to the implemented MMD source branch. The **1.11.2 port
 
 The pinned 1.11.2 Biomes O’ Plenty, OTG/Biome Bundle and Lost Cities builds have completed [repeated whole-chunk comparisons with and without weather](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Performance-and-Multiplayer). All seven biome/generator profiles also pass fresh seasonal population checks. BOP’s native decoration variation and the effects of dense winter cover are documented with the results.
 
-RTG, Thaumcraft and AgriCraft have no published 1.11.2 targets in this qualification set. Their 1.10.2 support remains documented in its own guide. The 1.11.2 JEI bridge has API and dedicated-server loading coverage; its client category still needs gameplay acceptance.
+RTG, Thaumcraft and AgriCraft have no published 1.11.2 targets in this qualification set. Their 1.10.2 support remains documented in its own guide. The pinned JEI 4.5.1.296 bridge has completed [packaged client checks and screenshot review](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-JEI-Client-Checks), including live C/F readouts, server rules, optional plants, disabling and reconnects. General manual gameplay remains separate.
