@@ -7,8 +7,9 @@ This wiki is for players, server owners, modpack authors and mod developers. Sta
 | Minecraft version | Guide | Mod version documented | Java API | Status |
 | --- | --- | --- | --- | --- |
 | 1.10.2 | [Open the guide](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Minecraft-1.10.2) | 0.1.21.110021 | 8 | Implemented on the MMD source branch; use the project’s file listing for available downloads. |
+| 1.11.2 | [Open the port guide](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Minecraft-1.11.2) | 0.1.21.111021 | 8 | Local port candidate; not published. Packaged checks and outstanding acceptance are recorded in its guide. |
 
-Future ports will receive their own guide and compatibility entries. A row here documents implementation support, not a promise that a binary has already been published.
+Each port has its own guide and compatibility entries. See the [integration versions matrix](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Integration-Versions). A row here documents implementation support, not a promise that a binary has already been published.
 
 ## Find what you need
 
