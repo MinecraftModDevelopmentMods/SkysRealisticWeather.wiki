@@ -24,6 +24,7 @@ The 1.11.2 port keeps the 365-Minecraft-day year, Per Biome Climate default, con
 - [Generator compatibility](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Generator-Compatibility)
 - [Administration](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Administration)
 - [Saved world settings](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Saved-World-Settings)
+- [Dependency metadata and publishing](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Publishing-and-Dependencies)
 - [Real-world weather requests](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Real-World-Weather)
 
 ## Java API

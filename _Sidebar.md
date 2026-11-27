@@ -12,6 +12,7 @@
 - [Multiplayer and performance](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Performance-and-Multiplayer)
 - [JEI client checks](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-JEI-Client-Checks)
 - [Integration versions](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Integration-Versions)
+- [Dependency metadata and publishing](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Publishing-and-Dependencies)
 
 ## Minecraft 1.10.2
 
