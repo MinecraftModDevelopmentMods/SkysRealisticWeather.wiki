@@ -1,4 +1,4 @@
-[Home](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Home) · [Version support](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Version-Support)
+[Home](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Home) · [Version support](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Version-Support) · [Languages](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Languages)
 
 ## Minecraft 1.11.2 port
 
