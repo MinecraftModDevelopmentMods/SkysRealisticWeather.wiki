@@ -1,6 +1,6 @@
 # Minecraft 1.10.2 guide
 
-> Minecraft 1.10.2 · Sky’s Realistic Weather 0.1.21.110021 · API 8 · config 8. See [version support](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Version-Support) before using these examples in another port.
+> Minecraft 1.10.2 · Sky’s Realistic Weather 0.1.22.110021 · API 8 · config 8. See [version support](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Version-Support) before using these examples in another port.
 
 The supported baseline is Forge 12.18.3.2511 with Java 8 for Minecraft. The mod has no required content-mod dependency. Java 17 is used for this checkout’s Gradle build, not for launching the game.
 
@@ -24,3 +24,7 @@ The supported baseline is Forge 12.18.3.2511 with Java 8 for Minecraft. The mod 
 
 ---
 [Wiki home](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Home) · [Minecraft 1.10.2 guide](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Minecraft-1.10.2) · [Implementation source](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/blob/a4c6f7930c06cd97c2a503deecc6f92137c167f3/README.md)
+
+## Language update
+
+Release 0.1.22 includes item names, thermometer instructions, HUD labels and keybindings in 18 language variants. Config editors and plant suitability explanations still use English. The [GitHub release](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/releases/tag/0.1.22.110021) and matching Maven artifacts are public; the CurseForge listing is pending.

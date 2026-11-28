@@ -4,7 +4,7 @@ Use a release built for your Minecraft version and loader. Match client and serv
 
 | Minecraft | Loader baseline | Game Java | Mod documented | API | Config | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1.10.2 | Forge 12.18.3.2511 | Java 8 | 0.1.21.110021 | 8 | 8 | [master-1.10.2](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/tree/master-1.10.2) |
+| 1.10.2 | Forge 12.18.3.2511 | Java 8 | 0.1.22.110021 | 8 | 8 | [master-1.10.2](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/tree/master-1.10.2) |
 | 1.11.2 | Forge 13.20.1.2588 | Java 8 | 0.1.21.111021 | 8 | 8 | [master-1.11.2](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/tree/master-1.11.2) · [release](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/releases/tag/0.1.21.111021) |
 
 The 1.11.2 port has its own version hub, API examples, [integration matrix](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Integration-Versions) and configuration notes. The release is public on GitHub and Maven; [Also available on CurseForge](https://www.curseforge.com/minecraft/mc-mods/skysrealisticweather/files/9858141). Automated two-client multiplayer and repeated whole-chunk checks are [documented separately](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Performance-and-Multiplayer). Do not copy a Forge config or a CraftTweaker script into another port without checking that port’s guide.
