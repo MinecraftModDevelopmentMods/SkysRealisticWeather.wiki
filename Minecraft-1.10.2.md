@@ -27,4 +27,4 @@ The supported baseline is Forge 12.18.3.2511 with Java 8 for Minecraft. The mod 
 
 ## Language update
 
-Release 0.1.22 includes item names, thermometer instructions, HUD labels and keybindings in 18 language variants. Config editors and plant suitability explanations still use English. The [GitHub release](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/releases/tag/0.1.22.110021) and matching Maven artifacts are public; the CurseForge listing is pending.
+Release 0.1.22 includes item names, thermometer instructions, HUD labels and keybindings in 18 language variants. Config editors and plant suitability explanations still use English. The [GitHub release](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/releases/tag/0.1.22.110021) and matching Maven artifacts are public, along with the approved [CurseForge release](https://www.curseforge.com/minecraft/mc-mods/skysrealisticweather/files/9863605).
