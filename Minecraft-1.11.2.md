@@ -1,6 +1,6 @@
 # Minecraft 1.11.2
 
-> Release 0.1.21.111021 · Forge 13.20.1.2588 · Java 8 · API 8 · config 8. [Download on GitHub](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/releases/tag/0.1.21.111021). CurseForge approval is pending.
+> Release 0.1.21.111021 · Forge 13.20.1.2588 · Java 8 · API 8 · config 8. [Download on GitHub](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/releases/tag/0.1.21.111021). [Also available on CurseForge](https://www.curseforge.com/minecraft/mc-mods/skysrealisticweather/files/9858141).
 
 The 1.11.2 port keeps the 365-Minecraft-day year, Per Biome Climate default, configurable seasons, farming rules, thermometers, local heating and API contracts. It uses version-appropriate integration jars and the Forge 1.11 APIs.
 

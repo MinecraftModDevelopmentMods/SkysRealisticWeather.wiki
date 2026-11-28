@@ -1,6 +1,6 @@
 # Integration versions
 
-The 1.10.2 entries refer to the implemented MMD source branch. The **1.11.2 port is local and unpublished**; its [pinned builds and qualification](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Port-Status) document the checks performed so far. General manual gameplay and visual acceptance remain separate. Install third-party jars for the same Minecraft version.
+Both the 1.10.2 and 1.11.2 versions are released. The 1.11.2 [pinned builds and qualification](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.11.2-Port-Status) document its supported integration versions and checks. Install third-party jars for the same Minecraft version.
 
 | Mod | Minecraft versions | Integration |
 | --- | --- | --- |
