@@ -49,3 +49,16 @@
 - [Heating and zones](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Temperature-Zones)
 
 [Troubleshooting](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.10.2-Troubleshooting)
+
+### Minecraft 1.12.2 candidate
+
+- [Guide](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/Minecraft-1.12.2)
+- [Port status](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.12.2-Port-Status)
+- [KubeJS](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.12.2-KubeJS)
+- [Modpack integrations](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.12.2-Modpack-Integrations)
+- [API reference](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.12.2-API-Reference)
+- [Temperature zones](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.12.2-Temperature-Zones)
+- [Biome audit](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.12.2-Biome-Audit)
+- [Performance and multiplayer](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.12.2-Performance-and-Multiplayer)
+- [JEI and HEI checks](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.12.2-Recipe-Viewer-Checks)
+- [Client transport](https://github.com/MinecraftModDevelopmentMods/SkysRealisticWeather/wiki/1.12.2-Client-Transport)
